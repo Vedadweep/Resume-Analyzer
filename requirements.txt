@@ -1,0 +1,6 @@
+streamlit
+pdfminer.six
+nltk
+scikit-learn
+pandas
+plotly
